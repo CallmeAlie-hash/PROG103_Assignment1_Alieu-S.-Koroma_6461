@@ -1,2 +1,2 @@
-# PROG103_Assignment1_YourName_YourID
+# PROG103_Assignment1_Alieu S. Koroma_6461
 Python assignment
